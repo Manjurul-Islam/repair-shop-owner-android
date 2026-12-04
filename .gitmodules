@@ -1,0 +1,3 @@
+[submodule "portal"]
+	path = portal
+	url = https://github.com/Manjurul-Islam/repair-shop-owner-portal.git
